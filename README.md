@@ -2,8 +2,7 @@
 
 Desarrollador de software con experiencia en **desarrollo web, móvil, videojuegos y herramientas de escritorio/sistemas**. Me gusta trabajar tanto en backend y bases de datos como en interfaces y entornos multiplataforma.
 
-[![Rustyard crew: Deckhand](https://rustyard.store/crew/deckhand.svg)](https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3AWillyMaster2005)
-
+[![Rustyard crew: Rigger](https://rustyard.store/crew/rigger.svg)](https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3AWillyMaster2005)
 ---
 
 ## Stack tecnológico
